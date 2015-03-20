@@ -26,14 +26,5 @@
 
 
 
- 35) Press "Build now"
- 36) Under "Build History", press the line that appears
- 37) Press "Console output"
- 38) Interpret the output and determine if your clone was successful. Hopefully it was.
-
-
-
-  
-
 
 
