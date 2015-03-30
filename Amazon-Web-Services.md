@@ -1,4 +1,7 @@
-    Register for a free one year tier at http://aws.amazon.com/free/
+From: https://explorers.myjetbrains.com/youtrack/issue/POC-22
+Author: Igor Erokhin
+
+Register for a free one year tier at http://aws.amazon.com/free/
     Check out http://aws.amazon.com/getting-started/
         Things we need:
          - aws account
