@@ -1,3 +1,5 @@
+From: https://explorers.myjetbrains.com/youtrack/issue/POC-10 and https://explorers.myjetbrains.com/youtrack/issue/POC-15
+Author: Adriano Stewart
 
 Automatic building of all pushes in repo (with tags on successful builds):
 
