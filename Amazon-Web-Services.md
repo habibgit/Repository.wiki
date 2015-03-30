@@ -2,7 +2,7 @@ From: https://explorers.myjetbrains.com/youtrack/issue/POC-22
 Author: Igor Erokhin
 
 Register for a free one year tier at http://aws.amazon.com/free/
-    Check out http://aws.amazon.com/getting-started/
+Check out http://aws.amazon.com/getting-started/
         Things we need:
          - aws account
          - IAM user, remember to download the credentials
@@ -15,6 +15,7 @@ from specific address range for specific port.
 - Let CircleCi use the server to deploy the code.
 this step is not automated, but it is similar to other IaaS providers since we setup a
 Amazon Linux box and can use yum instead of apt-get.
+
 Example repo:
 https://github.com/interlinear/Repository
 Builds at:
