@@ -3,7 +3,7 @@ Author: Igor Erokhin
 
 Register for a free one year tier at http://aws.amazon.com/free/  
 Check out http://aws.amazon.com/getting-started/  
-        Things we need:
+        Things we need:  
          - aws account
          - IAM user, remember to download the credentials
 - Add them to CircleCi AWS Credentials (In Project Settings -> AWS Credentials)
