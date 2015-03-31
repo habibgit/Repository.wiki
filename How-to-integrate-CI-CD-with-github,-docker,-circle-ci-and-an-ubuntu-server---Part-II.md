@@ -1,8 +1,8 @@
-## A miniature project
+### A miniature project
 
 So you have just created your first CI project. The next step is to deploy this project to a server. You can of course run this locally, but then the whole point of CI/CD disappears. 
 
-### Setting up the Ubuntu server
+#### Setting up the Ubuntu server
 
 Before we actually set up the server, you will need a SSH keyset. To do this, open your bash commando window in your project folder. Write the following line:
 
@@ -15,7 +15,7 @@ If your background is gray, click on your username > Switch to new portal. If yo
 >Alternative: 
 >Click on Marketplace and search for Docker. Choose Docker on Ubuntu Server and follow the same steps as above.  >This will give you a server with Docker installed and ready to use. Having done this a few times, it never seems >to want to execute and set the server up, so I have stopped trying this. If you try this step, the next part can >be skipped.
 
-### Installing docker on the server
+#### Installing docker on the server
 
 I would recommend using MobaXTerm as your SSH client if you want to follow the tutorial, but other SSH clients are also acceptable (not PuTTY as they do not recognize the private key you created, and not Git Bash as it does not accept commands). Open MobaXTerm and navigate to Session > SSH. The remote host is the link to your server. This can be found if you click on your server and look for the DNS name. Check specify username and enter the username you created when creating the server. Click on Advanced SSH Settings, check Use private key and navigate to your private key found in the root of your project folder (the one not ending with .pub) and click ok. If this is the first time setting up the server, it should start automatically. If not, double click on the server in saved sessions.
  
@@ -37,7 +37,7 @@ To check that docker is installed you can run this command:
 
 You should see the docker and build version. Now we can add some commands to your circle.yml file.
 
-### Setting up the Circle CI
+#### Setting up the Circle CI
 
 Add the following lines to your file under docker login/docker push and modify the username and link to your server. It will be the same as entered into MobaXTerm earlier. To make things easier I have already configured a database for you. You can use any CouchDB database, but the correct results cannot be guaranteed. 
 
@@ -54,7 +54,7 @@ You also need to edit hub (found under deployment) to production. The final step
 
 Click submit and push your project to github. 
 
-### Final configuration of the server
+#### Final configuration of the server
 
 The final step is to expose the ports of the website to the internet. To do this, go to your Microsoft Azure account and enter the new portal (Check part I if you are unsure how to do this). Click on your server. If you do not find it on your “desktop”, click browse all > Virtual machines > your server.
 Click on setting > Endpoints > +. Enter a descriptive name for your website (the port that will be visible) and enter 80 in public and private port. Let protocol stay on TCP. Click ok and you can visit your website. The link will be as following:
