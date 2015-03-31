@@ -13,7 +13,7 @@ Navigate your browser to a hosting service (azure.microsoft.com if you want to f
 If your background is gray, click on your username > Switch to new portal. If your background is blue and there are a bunch of tiles, you are at the right portal. The next step is to create the Ubuntu server. Click on marketplace > Virtual Machines > Ubuntu Server > Ubuntu Server 14.04 LTS. Add a hostname of your choice, a username that you can remember, choose SSH Public Key authentication and paste the content of your public key in the text field. The key should be located at the root of your git project folder (ends with .pub). Scroll to the bottom and choose a location near you. Click create and wait. 
 
 >Alternative: 
->Click on Marketplace and search for Docker. Choose Docker on Ubuntu Server and follow the same steps as above.  >This will give you a server with Docker installed and ready to use. Having done this a few times, it never seems >to want to execute and set the server up, so I have stopped trying this. If you try this step, the next part can >be skipped.
+Click on Marketplace and search for Docker. Choose Docker on Ubuntu Server and follow the same steps as above.  This will give you a server with Docker installed and ready to use. Having done this a few times, it never seems to want to execute and set the server up, so I have stopped trying this. If you try this step, the next part can be skipped.
 
 #### Installing docker on the server
 
