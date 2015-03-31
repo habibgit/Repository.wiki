@@ -6,7 +6,7 @@ It is assumed that you know the minor steps of creating a repository on github, 
 
 Create an account at www.github.com and create a repository. 
 Remember to create a folder on your computer where the repository will be saved locally.
->(https://help.github.com/articles/creating-a-new-repository/)
+>https://help.github.com/articles/creating-a-new-repository/
 
 ### Setting up docker
 
@@ -26,7 +26,9 @@ There is also some code that must be edited. Navigate to src > main > java > Con
 * .setUserName(…)
 * .setPassword(…)
 
-You must also edit the protocol to “http” and the host to “localhost”. Save the file and navigate back to the root folder of your git project. 
+You must also edit the protocol to “http” and the host to “localhost”. Save the file and navigate back to the root folder of your git project.
+
+You can also delete all the files inside the test folder.
 
 ### Understanding the Dockerfile
 
