@@ -9,8 +9,11 @@ _navigateTo("http://127.0.0.1:8080/testmaven-maven/index.html");
 _click(_submit("Add random document to database"));
 
 var $expectedadd = "Successfully added document to database."; // Expected string for success
+
 var $messageadd  = _getText(_div("message"));                  // Untrimmed contents of the div containing the response
+
 var $idadd       = $messageadd.slice(45);                      // Trimmed above string to only get the id of the added db element
+
 var $actualadd   = $messageadd.slice(0, 40);                   // Trimmed aboveabove string to only get the text related to success/failure
 
 // Is the expected (success) text equal to the (trimmed) response text?
