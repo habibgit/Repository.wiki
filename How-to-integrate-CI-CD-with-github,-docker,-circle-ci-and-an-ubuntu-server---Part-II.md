@@ -1,5 +1,4 @@
 ## A miniature project
-## Part II
 
 So you have just created your first CI project. The next step is to deploy this project to a server. You can of course run this locally, but then the whole point of CI/CD disappears. 
 
