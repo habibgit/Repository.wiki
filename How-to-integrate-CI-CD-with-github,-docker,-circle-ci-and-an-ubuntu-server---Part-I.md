@@ -28,7 +28,7 @@ There is also some code that must be edited. Navigate to src > main > java > Con
 
 You must also edit the protocol to “http” and the host to “localhost”. Save the file and navigate back to the root folder of your git project.
 
-You can also delete all the files inside the test folder.
+You can also delete or edit all the files inside the test folder. These are not perfect tests and should not be looked at as god objects.
 
 ### Understanding the Dockerfile
 
