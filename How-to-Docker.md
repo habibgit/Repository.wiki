@@ -2,12 +2,15 @@
 -> 	write this code
 !	Execute
 
-#Commands before you have your own version
-1: ! "boot2docker start" / navigate to boot2docker folder and run "boot2docker ssh"
-a) docker pull tpires/neo4j
-b) docker run -it -d -v /var/lib/neo4j/data:/c/Users/YOUR_USERNAME/neo4jdocker -p 7474:7474 tpires/neo4j
+1: Commands before you have your own version
 
-#GO TO	Oracle Virtual box
+! "boot2docker start" / navigate to boot2docker folder and run "boot2docker ssh"
+
+a) -> docker pull tpires/neo4j
+
+b) -> docker run -it -d -v /var/lib/neo4j/data:/c/Users/YOUR_USERNAME/neo4jdocker -p 7474:7474 tpires/neo4j
+
+2: GO TO Oracle Virtual box
 ! Settings -> network -> port forwarding
 	Protocol: 	TCP 
 	Host IP :	127.0.0.1
@@ -15,10 +18,10 @@ b) docker run -it -d -v /var/lib/neo4j/data:/c/Users/YOUR_USERNAME/neo4jdocker -
 	Guest IP :	
 	Guest Port: 	7474
 
-#GO TO	localhost:the_host_port_you_chose
+3: GO TO localhost:the_host_port_you_chose
 ! Add whatever you want!
 
-#GO TO	boot2docker window
+4: GO TO boot2docker window
 -> docker ps -a (locate ID of the container you just started) (alternative docker ps -l if it was the last container started)
 -> docker commit (three/four first digits of id found) username/branch_name	##No ( ) around ID
 -> docker run -itd username/branch_name /bin/bash
