@@ -1,14 +1,21 @@
 1: Navigate to https://www.openshift.com/ and sign up.
 
 2: When you click on the "start a new project" you will go through 3 steps:
+
   a)choose type of application: click on Jenkins server.
+
   b)configure the application: just choose a proper url on the public url box and the click on "create application"      on the bottom.
+
   c) click on the application and it will take you to the jenkins page.
 
 3: On your Jenkins page:
+ 
  a) Choose an item name and "Build a free-style software project".
+
  b) Press "OK"
+
  c) Under "Source Code Management" choose "Git".
+
  d) Input an adequate repository URL.
 
  f) navigate to you configure in your application.
