@@ -19,12 +19,19 @@
  d) Input an adequate repository URL.
 
  f) navigate to you configure in your application.
+
  g)under "source code managment"choose git and type in the github URL.
+
  h)mark the poll SCM radiobutton under build trigger.
+
  i)under build, choose Maven version:maven and Goals: clean verify.
+
  j)click on the advanced button and then type in the path to the pom.xml file in your project.
 
  3.1)Navigat to manage jenkins:
+
      a)In the "# of executors"-field tast 2.
+
      b)Under Maven configuraion choose :"Default settings provider:Use default maven settings " and "Default global settings provider:Use default maven global settings".
+
      c)Under Git fill in: "Name:Default" and "path to git executable : git".
