@@ -22,9 +22,13 @@ b) -> docker run -it -d -v /var/lib/neo4j/data:/c/Users/YOUR_USERNAME/neo4jdocke
 ! Add whatever you want!
 
 4: GO TO boot2docker window
+
 -> docker ps -a (locate ID of the container you just started) (alternative docker ps -l if it was the last container started)
+
 -> docker commit (three/four first digits of id found) username/branch_name	##No ( ) around ID
+
 -> docker run -itd username/branch_name /bin/bash
+
 -> docker exec (three/four first digits of id found) bash				##No ( ) around ID
 
 #You are now in the ubuntu of your neo4j image
