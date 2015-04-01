@@ -32,6 +32,7 @@
 
      a)In the "# of executors"-field tast 2.
 
-     b)Under Maven configuraion choose :"Default settings provider:Use default maven settings " and "Default global settings provider:Use default maven global settings".
+     b)Under Maven configuraion choose :
+ "Default settings provider:Use default maven settings " and "Default global settings provider:Use default maven global settings".
 
      c)Under Git fill in: "Name:Default" and "path to git executable : git".
