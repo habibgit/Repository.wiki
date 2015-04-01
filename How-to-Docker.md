@@ -3,9 +3,9 @@
 !	Execute
 
 #Commands before you have your own version
-! "boot2docker start" / navigate to boot2docker folder and run "boot2docker ssh"
--> docker pull tpires/neo4j
--> docker run -it -d -v /var/lib/neo4j/data:/c/Users/YOUR_USERNAME/neo4jdocker -p 7474:7474 tpires/neo4j
+1: ! "boot2docker start" / navigate to boot2docker folder and run "boot2docker ssh"
+a) docker pull tpires/neo4j
+b) docker run -it -d -v /var/lib/neo4j/data:/c/Users/YOUR_USERNAME/neo4jdocker -p 7474:7474 tpires/neo4j
 
 #GO TO	Oracle Virtual box
 ! Settings -> network -> port forwarding
