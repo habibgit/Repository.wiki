@@ -6,9 +6,11 @@ via ec2* modules. This method is not tested yet.
 Another tool is docker-machine which can bring up, down, create, destroy
 hosts and deploy docker containers on them. Who can test drive it? 
 In my fork of this repo interlinear/Repository
+
 Look in ansiblePlaybooks directory.
     cd ansiblePlaybooks
     ansible-playbook -i inventory playbook.yml
+
 Configs you need to do>
     setup your hosts in inventory
         you need to modify values in the file,
