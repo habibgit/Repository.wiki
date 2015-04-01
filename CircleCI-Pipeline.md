@@ -4,8 +4,6 @@ How to get CircleCI to:
     build a docker image based on contents of the git repo
     push the docker image to the cloud
 
-:
-
 (Attachments can be found here: https://explorers.myjetbrains.com/youtrack/issue/POC-16)
 
 1: Go to https://circleci.com/ - register/log in/federate
