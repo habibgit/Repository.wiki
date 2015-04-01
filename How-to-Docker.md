@@ -1,6 +1,6 @@
-#	Comment
--> 	write this code
-!	Execute
+-> means write this code
+
+! means	Execute
 
 1: Commands before you have your own version
 
