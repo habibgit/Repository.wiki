@@ -47,6 +47,7 @@ b) -> docker run -it -d -v /var/lib/neo4j/data:/c/Users/YOUR_USERNAME/neo4jdocke
 ! navigate to the line where you find 	org.neo4j.server.webserver.address=(random numbers and letters)
 ! Edit this line to 			org.neo4j.server.webserver.address=0.0.0.0
 -> Ctrl + c
+
 -> :save neo4j-server.properties
 
 -> Shift + Z
