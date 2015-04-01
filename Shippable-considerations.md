@@ -11,6 +11,6 @@ Daniel Eriksson:
 - The error messages can sometimes be somewhat obscure, i.e.:
 [object Object] /home/shippable/build/build.sh: line 89: [object: command not found
 
-- (Error messages in CircleCI are usually more concise
+- (Error messages in CircleCI are usually more concise)
 
 - Sometimes doesn't discover that a Git push has been done, and therefore won't start a new build automatically
