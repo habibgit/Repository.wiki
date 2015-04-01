@@ -28,7 +28,7 @@
 
  j)click on the advanced button and then type in the path to the pom.xml file in your project.
 
- 3.1)Navigate to manage Jenkins:
+ 3.1)Navigate to manage Jenkins
 
      a)In the "# of executors"-field tast 2.
 
