@@ -28,11 +28,11 @@
 
  j)click on the advanced button and then type in the path to the pom.xml file in your project.
 
- 3.1)Navigate to manage Jenkins
+ 3.1) Navigate to manage Jenkins:
 
-     a)In the "# of executors"-field tast 2.
+ a)In the "# of executors"-field choose 2.
 
-     b)Under Maven configuraion choose :
+ b)Under Maven configuraion choose :
  "Default settings provider:Use default maven settings " and "Default global settings provider:Use default maven global settings".
 
-     c)Under Git fill in: "Name:Default" and "path to git executable : git".
+ c)Under Git fill in: "Name:Default" and "path to git executable : git".
