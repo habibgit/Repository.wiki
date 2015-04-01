@@ -11,13 +11,11 @@ In my fork of this repo [interlinear/Repository](https://github.com/interlinear/
 Look in ansiblePlaybooks directory.
 
     cd ansiblePlaybooks
-
     ansible-playbook -i inventory playbook.yml
 
 Configs you need to do>
 
     setup your hosts in inventory
-
         you need to modify values in the file,
         you may use another cloud provider, just change
             ip, user, key file
