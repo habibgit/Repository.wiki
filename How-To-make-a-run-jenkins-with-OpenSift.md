@@ -6,7 +6,7 @@
 
  b)configure the application: just choose a proper url on the public url box and the click on "create application"      on the bottom.
 
- c) click on the application and it will take you to the jenkins page.
+ c) click on the application and it will take you to the Jenkins page.
 
 3: On your Jenkins page:
  
@@ -28,7 +28,7 @@
 
  j)click on the advanced button and then type in the path to the pom.xml file in your project.
 
- 3.1)Navigat to manage jenkins:
+ 3.1)Navigate to manage Jenkins:
 
      a)In the "# of executors"-field tast 2.
 
