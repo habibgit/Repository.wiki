@@ -12,9 +12,9 @@ As of now I've only tried this with Google cloud. This works fine, but the proce
 - Register at Google cloud
 - In Google Developers Console > My First Project > APIs & auth > APIs > Compute Engine API - press Enable API
 - To prepare for the next step, find your project ID in Google Developers Console > My First Project > Overview
-- Run this command: <DOCKER_MACHINE_EXECUTABLE> create -d google --google-project <PROJECT_ID> <DESIRED_DOCKER_MACHINE_NAME>
-- Run this command: <DOCKER_MACHINE_EXECUTABLE> env <DESIRED_DOCKER_MACHINE_NAME>
-- Run this command: docker-machine ssh <DESIRED_DOCKER_MACHINE_NAME>
+- Run this command: `<DOCKER_MACHINE_EXECUTABLE> create -d google --google-project <PROJECT_ID> <DESIRED_DOCKER_MACHINE_NAME>`
+- Run this command: `<DOCKER_MACHINE_EXECUTABLE> env <DESIRED_DOCKER_MACHINE_NAME>`
+- Run this command: `docker-machine ssh <DESIRED_DOCKER_MACHINE_NAME>`
 - You're in!
   
 ### What is Docker Swarm?  
