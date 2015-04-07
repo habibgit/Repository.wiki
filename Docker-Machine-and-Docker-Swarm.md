@@ -1,5 +1,5 @@
 ### What is Docker Machine?  
-Docker Machine provides a simple (one-line) setup for Docker hosts in the cloud. In other words; with one command line you can create a node and install ann initialize Docker on a host in the cloud.  
+Docker Machine provides a simple (one-line) setup for Docker hosts in the cloud. In other words; with one command line you can create a node and install and initialize Docker on a host in the cloud.  
   
 ### Which (cloud) providers does Docker Machine support?  
 amazonec2, azure, digitalocean, google, hyper-v, none, openstack, rackspace, softlayer, virtualbox, vmwarevcloudair, vmwarevsphere
