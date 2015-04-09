@@ -1,3 +1,5 @@
+This Jenkins plugin builds pull requests from GitHub and will report the results directly to the pull request via the GitHub Commit Status API
+
 1. Install GitHub Pull Request Builder.
 
 2. Go to: Manage Jenkins -> Configure System -> section Github Pull Request Builder.
