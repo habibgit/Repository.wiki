@@ -1,3 +1,5 @@
+Microsoft Azure is an open, flexible, enterprise-grade cloud computing platform
+
 1: Make a user on the Microsoft Azure site.
 
 2: If you get a site with gray background, click on your username and then "switch to new portal".
