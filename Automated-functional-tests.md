@@ -1,3 +1,5 @@
+Sahi - Web Automation and Test Tool. Sahi helps automate testing of complex web applications.
+
 You need: Sahi - http://sourceforge.net/projects/sahi/
 
 The script contents looks like this (probably not updated to work with the most recent version): 
