@@ -1,3 +1,5 @@
+Amazon Web Services offers reliable, scalable, and inexpensive cloud computing services.
+
 1: Register for a free one year tier at http://aws.amazon.com/free/
 
 2: Check out http://aws.amazon.com/getting-started/  
