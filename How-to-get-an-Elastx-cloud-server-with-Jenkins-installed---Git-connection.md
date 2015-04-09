@@ -1,3 +1,5 @@
+Elastx is a Platform as a Service (PaaS) hosting provider.
+
 1: Register at www.elastx.com
 
 2: Log in
