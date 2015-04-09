@@ -1,3 +1,5 @@
+Jenkins provides continuous integration services for software development.
+
 From: https://explorers.myjetbrains.com/youtrack/issue/POC-10 and https://explorers.myjetbrains.com/youtrack/issue/POC-15
 
 Automatic building of all pushes in repo (with tags on successful builds):
