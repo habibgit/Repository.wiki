@@ -1,3 +1,5 @@
+OpenShift - The Open Hybrid Cloud Application Platform.
+
 1: Navigate to https://www.openshift.com/ and sign up.
 
 2: When you click on the "start a new project" you will go through 3 steps:
