@@ -1,4 +1,4 @@
-with the world's first containerized continuous integration platform.
+Shippable - the world's first containerized continuous integration platform.
 
 Adriano Stewart:  
 We did not use Shippable because when we managed pull, build automaticly and make a docker image, the docker image was 10.5GB+. Because Daniel and Kim managed to make things work in CircleCI we decided that there was not point using more time on Shippable.
