@@ -1,3 +1,5 @@
+Docker - An open platform for distributed applications for developers and sysadmins.
+
 -> means write this code
 
 ! means	Execute
