@@ -1,3 +1,5 @@
+Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy.
+
 I have an example of using Ansible to deploy our docker containers. 
 Right now I reuse the existing AWS machine, but we would like
 to be able to create a new host when needed. Ansible can do this
