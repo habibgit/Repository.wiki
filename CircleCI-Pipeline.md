@@ -1,3 +1,5 @@
+CircleCI - Free Hosted Continuous Integration and Deployment for web and mobile applications.
+
 How to get CircleCI to:
 
     automatically pull after a git push
