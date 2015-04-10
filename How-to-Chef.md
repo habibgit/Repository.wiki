@@ -17,7 +17,7 @@ Next we will add the files to your .chef folder, which if you followed the previ
 
 Open a powershell window and navigate to your chef-repo. Execute the following command:
 
-    Chef generate cookbook cookbook/docker_test
+    chef generate cookbook cookbook/docker_test
 
 After a few seconds chef will have set up everything needed to start coding. Since this isn’t an advanced cookbook, we will only edit two files. 
 Open your metadata.rb file (chef-repo/cookbooks/docker_test/metadata.rb) and add these two lines
