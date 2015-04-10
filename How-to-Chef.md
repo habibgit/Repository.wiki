@@ -2,7 +2,7 @@ It is highly recommended going through the learn.chef.io courses for a Ubuntu ma
 
 The tutorial will assume that you have properly configured a Microsoft Windows (7) workstation. If you are unsure how to set up your Chef environment, follow the previous mentioned tutorials. The app that is used will be the one made in “How to CI-CD”, but we will not include the database so the app will not work. We will assume that “How to CI-CD” has been completed as we need the server and Circle CI 
 
-###Pre chef configuration steps
+####Pre chef configuration steps
 
 If you already have your chef private keys and a knife.rb file, this step can be skipped. Following this step with previously set up servers will make it impossible to reconnect using chef.
 Before we set up our cookbook for chef, we will need a few private keys. The first step is to go your management console. Click on the organization you will be working with and click on “Reset Validation Key” and “Generate Knife Config”. Next go to chef.io/account/password and click on “Get a New Key”. You should now have three files in your download folder:
@@ -13,7 +13,7 @@ Before we set up our cookbook for chef, we will need a few private keys. The fir
 
 Next we will add the files to your .chef folder, which if you followed the previous mentioned tutorials will be in your chef-repo folder.
 
-###Setting up the cookbook
+####Setting up the cookbook
 
 Open a powershell window and navigate to your chef-repo. Execute the following command:
 
@@ -56,7 +56,7 @@ This is the same as “docker run –d –p 80:8080 –name web ...”
 
 Here we are opening port 80 to tcp connections.
 
-###Uploading our dependencies and cookbook to chef
+####Uploading our dependencies and cookbook to chef
 
 Open your powershell window and navigate to chef-repo/cookbooks/docker_test/ .
 Write the following commands:
